@@ -1,7 +1,8 @@
 # Amity University Student Admin Dashboard
 
 A comprehensive student management system built for Amity University to streamline student administration, mental health monitoring, and dropout risk prediction.
-
+## Live Demo 
+  student-admin-dashboard-cyhvxx24p-itz-shikha-hubs-projects.vercel.app
 ## 🎯 Features
 
 ### Core Functionality
